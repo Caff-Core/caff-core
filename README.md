@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on a custom TK wrapper for Python<br>👯 I’m looking to collaborate on FastAPI based projects<br>🌱 I’m currently learning AWS
+🔭 I’m currently working on a movie reservation system<br>👯 I’m looking to collaborate on FastAPI based projects<br>🌱 I’m currently learning AWS
 
 
 ## 🌐 Socials:
