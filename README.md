@@ -1,27 +1,110 @@
-# 💫 About Me:
-🔭 I’m currently working on a movie reservation system<br>👯 I’m looking to collaborate on FastAPI based projects<br>🌱 I’m currently learning AWS
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Moses;Fullstack+Developer;CS+Graduate;I+Automate+Boring+Tasks" alt="Typing SVG" />
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mkay.py@gmail.com) 
+<img src="https://komarev.com/ghpvc/?username=caff-core&color=a78bfa&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=caffeine-junky&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=caffeine-junky&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=caffeine-junky&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=caffeine-junky&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+## <img src="https://api.iconify.design/lucide:user.svg?color=%23A78BFA" width="26" height="26" style="vertical-align:middle"/> About Me
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=caffeine-junky&limit=5&theme=radical&combine_all_yearly_contributions=true)
+- <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=%23A78BFA" width="16" height="16" style="vertical-align:middle"/> Computer Science graduate
+- <img src="https://api.iconify.design/lucide:code-2.svg?color=%23A78BFA" width="16" height="16" style="vertical-align:middle"/> **Fullstack Developer** — comfortable across the whole stack, from database to UI
+- <img src="https://api.iconify.design/lucide:zap.svg?color=%23A78BFA" width="16" height="16" style="vertical-align:middle"/> I have a soft spot for **automating boring, repetitive tasks** — if I've done something twice, I'm already scripting it for the third time
+- <img src="https://api.iconify.design/lucide:smartphone.svg?color=%23A78BFA" width="16" height="16" style="vertical-align:middle"/> I build for web *and* mobile — FastAPI/NestJS on the backend, React/React Native + Expo on the front
+- <img src="https://api.iconify.design/lucide:sprout.svg?color=%23A78BFA" width="16" height="16" style="vertical-align:middle"/> Currently exploring: **AI-assisted dev tooling & workflow automation**
+- <img src="https://api.iconify.design/lucide:send.svg?color=%23A78BFA" width="16" height="16" style="vertical-align:middle"/> Open to new opportunities — reach out below!
 
----
-[![](https://visitcount.itsvg.in/api?id=caffeine-junky&icon=9&color=13)](https://visitcount.itsvg.in)
+> <img src="https://api.iconify.design/lucide:bot.svg?color=%23A78BFA" width="16" height="16" style="vertical-align:middle"/> **Fun fact:** I've spent more hours automating a 5-minute task than the task would've ever taken me. No regrets.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br/>
+
+## <img src="https://api.iconify.design/lucide:wrench.svg?color=%23A78BFA" width="26" height="26" style="vertical-align:middle"/> Tech Stack
+
+**Languages**
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+
+**Frontend & Mobile**
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
+<img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro"/>
+<img src="https://img.shields.io/badge/TanStack-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack"/>
+
+**Backend**
+
+<img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS"/>
+<img src="https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge" alt="uv"/>
+
+**Databases**
+
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+
+**DevOps & Hosting**
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify"/>
+
+*(Swap Vercel/Netlify for whatever you actually deploy with — added as placeholders for "Web App hosting")*
+
+<br/>
+
+## <img src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%23A78BFA" width="26" height="26" style="vertical-align:middle"/> GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=caff-core&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Moses's GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caff-core&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=caff-core&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+<br/>
+
+## <img src="https://api.iconify.design/lucide:trophy.svg?color=%23A78BFA" width="26" height="26" style="vertical-align:middle"/> Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=caff-core&theme=tokyonight&no-frame=true&row=1&column=7" alt="trophies"/>
+
+</div>
+
+<br/>
+
+## <img src="https://api.iconify.design/lucide:mail.svg?color=%23A78BFA" width="26" height="26" style="vertical-align:middle"/> Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/moses-kubeka-3ab9902b5/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://moseskubeka.co.za" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="mailto:moseskubeka123@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="mailto:mkay.py@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/Dev_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Dev Email"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+<i>Thanks for stopping by — if something here looks broken, it's probably a script trying to fix itself.</i>
+</div>
