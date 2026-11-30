@@ -16,6 +16,7 @@ If I catch myself doing the same task twice, I start thinking about how to autom
 
 **Languages:** Python, TypeScript  
 **Web and data:** React, FastAPI, NestJS, PostgreSQL  
+**Mobile:** React Native, Expo  
 **Tools:** Git, Docker, Linux
 
 [Portfolio](https://moseskubeka.co.za) · [LinkedIn](https://www.linkedin.com/in/moses-kubeka-3ab9902b5/)
